@@ -13,6 +13,12 @@ The dataset contains 8 features along with GPS coordinates of pickup and dropoff
 6. pickup_datetime
 7. passenger_count
 
+### Architecture
+
+![New York City Taxi Fare Prediction architecture](docs/architecture.png)
+
+Regression pipeline: clean GPS trip records, engineer distance and time features, compare eight models.
+
 ### Techniques Used
 
 - Feature Engineering
